@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>跳一跳</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="game"></canvas>
+
+<div class="hud">
+  <div class="score-wrap">
+    <div class="score-label">得分</div>
+    <div class="score" id="score">0</div>
+  </div>
+  <div class="right-hud">
+    <div class="best">最高 <span id="best">0</span></div>
+    <button class="sound-btn" id="soundBtn" title="声音">🔊</button>
+  </div>
+</div>
+
+<div class="hint hide" id="hint">按住蓄力 · 松开跳跃</div>
+
+<div class="overlay" id="overlay">
+  <div class="card" id="startCard">
+    <h1>跳一跳</h1>
+    <p class="sub">按住蓄力，松开跳跃</p>
+    <button class="btn" id="startBtn">开始游戏</button>
+    <p class="tip">鼠标 / 触屏 / 空格键</p>
+  </div>
+
+  <div class="card hidden" id="overCard">
+    <h1 class="over-title">游戏结束</h1>
+    <div class="final-label">本局得分</div>
+    <div class="final" id="finalScore">0</div>
+    <div class="final-best" id="finalBest">最高分 0</div>
+    <button class="btn" id="retryBtn">再来一局</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
